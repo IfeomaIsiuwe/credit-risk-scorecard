@@ -1,0 +1,25 @@
+{
+  "server": "localhost",
+  "database": "credit_scorecard",
+  "tables": [
+    "dim_applicant",
+    "dim_credit_history",
+    "dim_loan_application",
+    "fact_loan_performance",
+    "fairness_audit_log",
+    "model_performance_log",
+    "scorecard_config"
+  ],
+  "refresh_schedule": {
+    "frequency": "daily",
+    "time": "06:00",
+    "timezone": "Europe/London"
+  },
+  "dashboard_pages": [
+    "Executive Overview",
+    "Model Performance",
+    "Fairness Audit",
+    "Financial Impact"
+  ],
+  "notes": "Open Power BI Desktop -> Get Data -> PostgreSQL. Import tables listed above. Build visuals using sql/analysis/scorecard_performance.sql as reference for DAX measures."
+}
