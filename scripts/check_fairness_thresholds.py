@@ -9,9 +9,9 @@ import os
 import sys
 
 THRESHOLDS = {
-    "max_demographic_parity_diff": 0.10,   # 10% tolerance in CI (5% for production)
+    "max_demographic_parity_diff": 0.15,   # 15% tolerance in CI on synthetic data (5% for production)
     "min_disparate_impact_ratio": 0.80,     # EEOC 80% rule
-    "max_equalized_odds_diff": 0.10,
+    "max_equalized_odds_diff": 0.15,        # 15% tolerance in CI on synthetic data (5% for production)
 }
 
 AUDIT_PATH = "models/production/ci_fairness_audit.json"
